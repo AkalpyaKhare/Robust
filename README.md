@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+ROBUST
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript E-commerce Application
 
-Currently, two official plugins are available:
+ROBUST is a frontend e-commerce application built with React and TypeScript. It allows users to browse products, search by name, and narrow product listings using category, price, and keyword filters.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application uses the DummyJSON API for product data and React Context API to manage filter states across components.
 
-## React Compiler
+Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Product listing with data fetched from an external API
 
-## Expanding the Oxlint configuration
+Search products by title
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Filter products by category
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Set minimum and maximum price ranges
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Filter products using keywords
+
+Sort products by price
+
+Paginated product listings
+
+Shared filter state using React Context API
+
+Tech Stack
+
+Frontend: React, TypeScript
+
+Styling: Tailwind CSS
+
+Routing: React Router DOM
+
+State Management: React Context API
+
+Icons: Lucide React
+
+API: DummyJSON
+
+Build Tool: Vite
